@@ -1,0 +1,5 @@
+planner,headway_s,num_plans,mean_obj,mean_confirmed_conflicts,runs_with_conflicts,mean_queue_wait_s,mean_path_wait_s,mean_completion_pct,total_energy_violations
+CTD-SIPP+,1.0,60,21634.9900,0.0333,2,92.8850,3.7031,99.6500,0
+CTD-SIPP+,2.0,60,21613.0607,0.0500,3,91.9540,7.1460,99.5500,0
+CTD-SIPP+,3.0,60,21624.5814,0.0500,3,90.6493,10.2982,99.5500,0
+CTD-SIPP+,4.0,60,21659.7551,0.0833,5,93.3936,13.6129,99.6500,0

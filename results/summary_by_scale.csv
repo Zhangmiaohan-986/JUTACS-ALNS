@@ -1,0 +1,4 @@
+scale,num_tasks,num_uavs,runs,full_feasible_pct,mean_sp_obj,mean_obj,run_sd_obj,within_instance_sd_obj,mean_path_cost,mean_wait_s,mean_runtime_s
+small,20,3,250,100.00,738.8110,2580.8394,127.1964,62.0797,713.3819,32.7230,51.2864
+medium,50,5,250,100.00,2607.0978,7589.4046,253.9697,217.4067,2559.2176,121.1863,123.5649
+large,100,8,250,100.00,6244.3344,16327.7797,646.2109,349.6392,6117.8108,325.5027,311.8729
